@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11822.322 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PromptProfilesDemo", "PromptProfilesDemo.csproj", "{0280CFF7-D083-F070-5A55-C9E66C4C7446}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0280CFF7-D083-F070-5A55-C9E66C4C7446}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0280CFF7-D083-F070-5A55-C9E66C4C7446}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0280CFF7-D083-F070-5A55-C9E66C4C7446}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0280CFF7-D083-F070-5A55-C9E66C4C7446}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A633A38-BA11-4F37-B4D3-DA64037AE9F3}
+	EndGlobalSection
+EndGlobal

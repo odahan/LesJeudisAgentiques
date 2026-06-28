@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/AgentCiCd.Core/AgentCiCd.Core.csproj" />
+  <Project Path="tests/AgentCiCd.Tests/AgentCiCd.Tests.csproj" />
+</Solution>

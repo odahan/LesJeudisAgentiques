@@ -1,0 +1,29 @@
+name: ci
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer les sources
+        uses: actions/checkout@v4
+
+      - name: Installer .NET 9
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+
+      - name: Restaurer les packages
+        run: dotnet restore
+
+      - name: Compiler en Release
+        run: dotnet build --configuration Release --no-restore
+
+      - name: Exécuter les tests déterministes
+        run: dotnet test --configuration Release --no-build

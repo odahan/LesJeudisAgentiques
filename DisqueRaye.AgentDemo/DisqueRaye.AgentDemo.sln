@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11819.183 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DisqueRaye.AgentDemo", "DisqueRaye.AgentDemo.csproj", "{28ED264C-D038-6401-2979-6B2ECADD5D9D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28ED264C-D038-6401-2979-6B2ECADD5D9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28ED264C-D038-6401-2979-6B2ECADD5D9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28ED264C-D038-6401-2979-6B2ECADD5D9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28ED264C-D038-6401-2979-6B2ECADD5D9D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7D4F2189-C77A-4584-80A1-1DB7668DDCBD}
+	EndGlobalSection
+EndGlobal

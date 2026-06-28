@@ -1,0 +1,16 @@
+// Schéma de transposition Microsoft Agent Framework.
+// Ce fichier est volontairement indicatif : l'API exacte utilisée dans votre projet peut varier.
+// Le pattern à conserver est le suivant : construire les function tools à partir du contexte utilisateur.
+
+var user = userContextProvider.GetCurrentUser();
+
+// La factory applique les rôles, claims, policies et contraintes métier.
+var tools = agentToolFactory.CreateToolsFor(user);
+
+// L'agent reçoit uniquement le catalogue filtré.
+var agent = CreateChatClientAgent(
+    instructions: systemPrompt,
+    tools: tools);
+
+// Un middleware ou filtre d'appel peut journaliser et bloquer les appels sensibles.
+var response = await agent.RunAsync(message);

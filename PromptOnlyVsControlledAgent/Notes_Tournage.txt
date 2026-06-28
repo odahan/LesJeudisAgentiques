@@ -1,0 +1,25 @@
+Notes de tournage
+=================
+
+1. Lancer la démo en mode naïf :
+   dotnet run -- naive
+
+   Commentaire :
+   "Ici, toute la confiance repose sur le prompt et sur la réponse libre du modèle. Même si la réponse semble correcte, l'application n'a encore rien garanti."
+
+2. Lancer la démo en mode contrôlé :
+   dotnet run -- controlled
+
+   Commentaire :
+   "Ici, MAF retourne directement un objet typé avec RunAsync<T>. C'est mieux qu'un texte libre ou qu'un JSON désérialisé manuellement. Mais la décision passe tout de même dans le validateur C#."
+
+3. Montrer RefundDecisionValidator.cs :
+   C'est le fichier le plus important de la vidéo.
+   La règle métier est codée, testable et versionnable.
+
+4. Montrer RefundTools.cs :
+   EvaluateRefundPolicy est un tool MAF sans effet de bord.
+   CreateRefundReviewDraft est appelé seulement par l'application après validation.
+
+5. Phrase clé :
+   "RunAsync<T> améliore l'intégration logicielle. Il ne transforme pas le modèle en autorité métier."
